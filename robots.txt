@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# The free course at /ai-from-zero-to-hero/ lists all its pages here.
+Sitemap: https://codemitvishal.github.io/ai-from-zero-to-hero/sitemap.xml
