@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Sign-in</title></head>
+<body style="font:16px system-ui,sans-serif;max-width:600px;margin:3rem auto">
+<p id="m">Finishing the sign-in on this computer…</p>
+<script>
+// Hands the sign-in code to the program on this same computer (127.0.0.1:8765). Nothing is stored or sent elsewhere.
+var q = location.search;
+if (q.indexOf("code=") > -1 || q.indexOf("error=") > -1) {
+  location.replace("http://127.0.0.1:8765/" + q);
+} else {
+  document.getElementById("m").textContent = "Nothing to do here.";
+}
+</script>
+</body></html>
