@@ -198,6 +198,12 @@ export const workProjects = [
 // Free courses I created and teach on YouTube
 export const courses = [
   {
+    title: "AI from Zero to Hero",
+    text: "Learn AI by watching it work: 129 free animated lessons, from your first line of Python to AI agents and AI security, with 11 learning paths.",
+    url: "https://codemitvishal.github.io/ai-from-zero-to-hero/",
+    tags: ["129 lessons", "Free"],
+  },
+  {
     title: "Python Foundations",
     text: "Python from zero: variables to classes, files and exceptions, with slides, exercises and quizzes.",
     url: "https://github.com/CodeMitVishal/python-foundations",
@@ -220,6 +226,7 @@ export const courses = [
 // Open-source projects and proofs of concept on GitHub (forks excluded)
 const gh = (name) => `https://github.com/CodeMitVishal/${name}`;
 export const repos = [
+  { name: "ai-from-zero-to-hero", text: "AI from Zero to Hero: free animated AI course website, from Python to AI agents and AI security.", lang: "JavaScript", year: 2026, cats: ["Courses", "AI"] },
   { name: "python-pro", text: "Free advanced Python course: from foundations to pro, web development and AI.", lang: "Python", year: 2026, cats: ["Courses", "Python", "AI"] },
   { name: "git-pro", text: "Git from zero to hero: lessons with real Git output, exercises and interview questions.", lang: "Shell", year: 2026, cats: ["Courses"] },
   { name: "python-foundations", text: "Code, exercises and slides for the Python Foundations course.", lang: "Python", year: 2026, cats: ["Courses", "Python"] },
