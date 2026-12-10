@@ -4,7 +4,7 @@
 
 The portfolio of Vishal Singh, Software Engineer (C# / .NET, Angular, Azure, Kubernetes, AI agents). It covers experience, case studies, projects, certifications, education and teaching, plus an AI assistant that answers questions about all of it. The site is in 12 hand-translated languages.
 
-![How the site works: Vite builds it to GitHub Pages, and the AI assistant asks a Cloudflare Worker that answers from the website content.](docs/architecture.svg)
+![How the site works, animated: Vite builds data.js and the translations to GitHub Pages, and a separate deploy bundles the same content into a Cloudflare Worker. In the browser, the language picker loads one dictionary or opens Google Translate. A chat question passes a personal-data check, then the Worker checks origin, rate limit, size and roles, picks the relevant sections and asks Workers AI.](docs/architecture.svg)
 
 | Part | Where | What it does |
 |---|---|---|
